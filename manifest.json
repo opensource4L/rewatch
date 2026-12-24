@@ -1,0 +1,6 @@
+{"manifest_version":3,"name":"Rewatch","version":"0.3.0","description":"Private watch tracker that only runs on sites you add.",
+"permissions":["storage","unlimitedStorage","scripting","activeTab","webNavigation"],
+"host_permissions":["https://graphql.anilist.co/*","https://api.tvmaze.com/*","https://api.themoviedb.org/*","https://www.themoviedb.org/*"],
+"optional_host_permissions":["*://*/*"],
+"background":{"service_worker":"bg.js","type":"module"},
+"action":{"default_popup":"popup.html"}}
